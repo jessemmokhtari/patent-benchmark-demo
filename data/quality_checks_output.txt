@@ -1,0 +1,53 @@
+Changed database context to 'patent_demo'.
+controle|valeur|attendu|statut
+--------|------|-------|------
+A01 Lignes dbo.patent|28965|28965|OK
+A02 Lignes dbo.assignee|59|59|OK
+A03 Lignes dbo.patent_assignee|29774|29774|OK
+A04 Lignes dbo.patent_cpc|60797|60797|OK
+A05 Lignes dbo.citation|40634|40634|OK
+A10 Brevets sans déposant|0|0|OK
+A11 Brevets sans CPC (1 attendu d'après le filtrage)|1|1|OK
+A12 Titres vides ou NULL|0|0|OK
+A20 Dates d'octroi hors 2015-2024|0|0|OK
+A21 Dates d'octroi dans le futur|0|0|OK
+A22 Brevets dont la date est absente de bi.dim_date|0|0|OK
+A30 Doublons de patent_id dans bi.fact_patent (lignes - brevets distincts)|0|0|OK
+A31 Brevets rattachés à plusieurs entreprises du benchmark|0|0|OK
+A32 Lignes de bi.fact_patent - lignes de dbo.patent|0|0|OK
+A40 Citations dont le brevet cité est absent de dbo.patent|0|0|OK
+A41 Brevet qui se cite lui-même|0|0|OK
+A42 Citations entre brevets de la MÊME entreprise (auto-citations, comptées)|9223|NULL|INFO
+A43 Somme des citations reçues (fact) - lignes dbo.citation|0|0|OK
+
+(18 rows affected)
+entreprise|nb_brevets|citations_recues
+----------|----------|----------------
+Texas Instruments|9331|13640
+Infineon|7555|10162
+STMicroelectronics|6917|9502
+NXP|5162|7330
+
+(4 rows affected)
+controle|valeur|attendu|statut
+--------|------|-------|------
+B01 Lignes brutes interne.evaluation_interne_SIMULEE (SIMULÉ)|18152|NULL|INFO
+B02 Identifiants mal formatés (brut <> normalisé : espaces, casse, virgules, préfixe US)|692|NULL|INFO
+B03 Identifiants NULL ou vides|0|NULL|INFO
+B04 Identifiants normalisés distincts|17633|NULL|INFO
+B05 Doublons d'évaluation (lignes - identifiants distincts)|519|NULL|INFO
+B06 Brevets évalués introuvables dans les données publiques (distincts)|346|NULL|INFO
+B07 Brevets évalués retrouvés dans les données publiques (distincts)|17287|NULL|INFO
+B08 Brevets publics sans évaluation|11678|NULL|INFO
+B09 Scores invalides (hors 1-5 ou NULL), lignes écartées de la dimension|0|NULL|INFO
+B10 Catégories hors liste (stratégique / à surveiller / à abandonner)|0|NULL|INFO
+B11 Dates de revue NULL ou dans le futur|0|NULL|INFO
+B12 Doublons restants dans bi.dim_evaluation_simulee (doit être 0)|0|0|OK
+
+(12 rows affected)
+indicateur|valeur_pct
+----------|----------
+Taux de correspondance des identifiants évalués (SIMULÉ)|98.04
+Taux de brevets publics évalués (SIMULÉ)|59.68
+
+(2 rows affected)

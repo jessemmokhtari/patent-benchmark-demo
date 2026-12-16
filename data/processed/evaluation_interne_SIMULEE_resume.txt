@@ -1,0 +1,10 @@
+DONNÉES SIMULÉES - démonstration de la méthode de croisement, aucune évaluation réelle.
+Graine aléatoire : 20261216
+Brevets publics dans l'échantillon : 28,965
+Brevets publics évalués (SIMULÉ, avant défauts) : 17,287 (59.7%)
+Lignes en doublon injectées : 519
+Brevets absents des données publiques injectés : 346
+Lignes avec identifiant mal formaté injectées : 692
+Lignes totales écrites : 18,152
+Corrélation score simulé / log(1+citations reçues) : 0.50
+Répartition des catégories (lignes) : stratégique=5,676, à abandonner=6,083, à surveiller=6,393

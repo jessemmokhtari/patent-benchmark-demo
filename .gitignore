@@ -1,0 +1,15 @@
+# Données brutes (3 Go) et archives : à retélécharger avec scripts/01_download.py
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+# Exports intermédiaires régénérables
+data/render/*.tsv
+*.utf16
+# Notes de travail personnelles
+CLAUDE.md
+.claude/
+# Documents tiers téléchargés
+docs/source/
+# Divers
+__pycache__/
+*.pyc

@@ -1,0 +1,107 @@
+4 fichiers, 3.21 Go au total -> C:\Users\ALIENWARE\nxp-patent-demo\data\raw
+
+g_patent.tsv.zip (223 Mo)
+    0%  1 / 223 Mo
+    5%  12 / 223 Mo
+   10%  23 / 223 Mo
+   15%  34 / 223 Mo
+   20%  45 / 223 Mo
+   25%  57 / 223 Mo
+   30%  67 / 223 Mo
+   35%  79 / 223 Mo
+   40%  90 / 223 Mo
+   45%  101 / 223 Mo
+   50%  112 / 223 Mo
+   55%  124 / 223 Mo
+   60%  134 / 223 Mo
+   65%  146 / 223 Mo
+   70%  156 / 223 Mo
+   75%  168 / 223 Mo
+   80%  179 / 223 Mo
+   85%  190 / 223 Mo
+   90%  201 / 223 Mo
+   95%  213 / 223 Mo
+  100%  223 / 223 Mo
+  taille et MD5 OK
+
+g_assignee_disambiguated.tsv.zip (347 Mo)
+    0%  1 / 347 Mo
+    5%  18 / 347 Mo
+   10%  36 / 347 Mo
+   15%  52 / 347 Mo
+   20%  70 / 347 Mo
+   25%  87 / 347 Mo
+   30%  105 / 347 Mo
+   35%  122 / 347 Mo
+   40%  139 / 347 Mo
+   45%  156 / 347 Mo
+   50%  174 / 347 Mo
+   55%  191 / 347 Mo
+   60%  209 / 347 Mo
+   65%  226 / 347 Mo
+   70%  243 / 347 Mo
+   75%  261 / 347 Mo
+   80%  278 / 347 Mo
+   85%  296 / 347 Mo
+   90%  312 / 347 Mo
+   95%  330 / 347 Mo
+  100%  347 / 347 Mo
+  taille et MD5 OK
+
+g_cpc_current.tsv.zip (485 Mo)
+    0%  1 / 485 Mo
+    5%  25 / 485 Mo
+   10%  49 / 485 Mo
+   15%  73 / 485 Mo
+   20%  98 / 485 Mo
+   25%  122 / 485 Mo
+   30%  146 / 485 Mo
+   35%  170 / 485 Mo
+   40%  195 / 485 Mo
+   45%  219 / 485 Mo
+   50%  243 / 485 Mo
+   55%  267 / 485 Mo
+   60%  292 / 485 Mo
+   65%  316 / 485 Mo
+   70%  340 / 485 Mo
+   75%  365 / 485 Mo
+   80%  389 / 485 Mo
+   85%  413 / 485 Mo
+   90%  437 / 485 Mo
+   95%  461 / 485 Mo
+  100%  485 / 485 Mo
+  taille et MD5 OK
+
+g_us_patent_citation.tsv.zip (2,157 Mo)
+    0%  1 / 2,157 Mo
+    5%  108 / 2,157 Mo
+   10%  216 / 2,157 Mo
+   15%  324 / 2,157 Mo
+   20%  432 / 2,157 Mo
+   25%  540 / 2,157 Mo
+   30%  647 / 2,157 Mo
+   35%  755 / 2,157 Mo
+   40%  863 / 2,157 Mo
+   45%  971 / 2,157 Mo
+   50%  1,079 / 2,157 Mo
+   55%  1,187 / 2,157 Mo
+   60%  1,294 / 2,157 Mo
+   65%  1,402 / 2,157 Mo
+   70%  1,510 / 2,157 Mo
+   75%  1,618 / 2,157 Mo
+   80%  1,726 / 2,157 Mo
+   85%  1,834 / 2,157 Mo
+   90%  1,941 / 2,157 Mo
+   95%  2,049 / 2,157 Mo
+  100%  2,157 / 2,157 Mo
+  taille et MD5 OK
+
+En-têtes réels des fichiers :
+g_patent.tsv.zip
+  g_patent.tsv: ['"patent_id"', '"patent_type"', '"patent_date"', '"patent_title"', '"wipo_kind"', '"num_claims"', '"withdrawn"', '"filename"']
+g_assignee_disambiguated.tsv.zip
+  g_assignee_disambiguated.tsv: ['"patent_id"', '"assignee_sequence"', '"assignee_id"', '"disambig_assignee_individual_name_first"', '"disambig_assignee_individual_name_last"', '"disambig_assignee_organization"', '"assignee_type"', '"location_id"']
+g_cpc_current.tsv.zip
+  g_cpc_current.tsv: ['"patent_id"', '"cpc_sequence"', '"cpc_section"', '"cpc_class"', '"cpc_subclass"', '"cpc_group"', '"cpc_type"']
+g_us_patent_citation.tsv.zip
+  g_us_patent_citation.tsv: ['"patent_id"', '"citation_sequence"', '"citation_patent_id"', '"citation_date"', '"record_name"', '"wipo_kind"', '"citation_category"']

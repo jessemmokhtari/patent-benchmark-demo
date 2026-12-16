@@ -1,0 +1,15 @@
+[     0s] Table de correspondance : 137 variantes retenues -> ['Infineon', 'NXP', 'STMicroelectronics', 'Texas Instruments']
+[    18s] g_assignee_disambiguated : 8,385,078 lignes lues, 72,609 liens brevet-déposant retenus
+[    37s] g_patent : 9,075,421 lignes lues ; candidats écartés : 254 hors type 'utility', 106 retirés, 42,244 hors période, 0 date invalide, 0 doublons
+[    37s] g_patent : 28,965 brevets retenus (2015-01-01 -> 2024-12-31)
+[    37s] Écrit patent.csv (28,965), patent_assignee.csv (29,774), assignee.csv (59)
+[    80s] g_cpc_current : 56,755,723 lignes lues, 60,797 lignes (brevet, section, classe, sous-classe) distinctes
+[   108s]   citations : 25,000,000 lignes parcourues, 16,874 retenues
+[   134s]   citations : 50,000,000 lignes parcourues, 37,112 retenues
+[   156s]   citations : 75,000,000 lignes parcourues, 37,113 retenues
+[   177s]   citations : 100,000,000 lignes parcourues, 37,117 retenues
+[   203s]   citations : 125,000,000 lignes parcourues, 38,727 retenues
+[   222s] g_us_patent_citation : 145,878,465 lignes lues, 40,634 citations reçues distinctes retenues
+[   222s] Brevets distincts par entreprise (échantillon public, 2015-2024, utility) : Infineon=7,555, NXP=5,162, STMicroelectronics=6,917, Texas Instruments=9,331
+[   222s] Brevets rattachés à plusieurs entreprises du benchmark : 0
+[   222s] Brevets sans CPC : 1

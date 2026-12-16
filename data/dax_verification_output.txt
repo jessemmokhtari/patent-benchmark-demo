@@ -1,0 +1,51 @@
+Changed database context to 'patent_demo'.
+
+(28965 rows affected)
+mesure|contexte|valeur
+------|--------|------
+01 Nb brevets|Total|28965.0
+01 Nb brevets|NXP|5162.0
+01 Nb brevets|Année 2024|2483.0
+01 Nb brevets|NXP, année 2024|316.0
+02 Nb brevets (année N-1)|Année 2024|2699.0
+02 Nb brevets (année N-1)|NXP, année 2024|426.0
+03 Évolution sur un an %|Année 2024|-8.0029640607630004
+03 Évolution sur un an %|NXP, année 2024|-25.821596244131001
+04 Part du déposant %|Total|100.0
+04 Part du déposant %|NXP|17.821508717417
+04 Part du déposant %|Année 2024|100.0
+04 Part du déposant %|NXP, année 2024|12.726540475230999
+05 Citations moyennes par brevet|Total|1.4028655273599999
+05 Citations moyennes par brevet|NXP|1.419992251065
+05 Citations moyennes par brevet|Année 2024|6.6049134110999996E-2
+05 Citations moyennes par brevet|NXP, année 2024|2.2151898733999999E-2
+06 Nb domaines CPC couverts|Total|318.0
+06 Nb domaines CPC couverts|NXP|179.0
+06 Nb domaines CPC couverts|Année 2024|170.0
+06 Nb domaines CPC couverts|NXP, année 2024|60.0
+07 Citations reçues totales|Total|40634.0
+07 Citations reçues totales|NXP|7330.0
+07 Citations reçues totales|Année 2024|164.0
+07 Citations reçues totales|NXP, année 2024|7.0
+08 Part des brevets cités au moins une fois %|Total|38.594855860521001
+08 Part des brevets cités au moins une fois %|NXP|42.774118558698
+08 Part des brevets cités au moins une fois %|Année 2024|2.7788964961730001
+08 Part des brevets cités au moins une fois %|NXP, année 2024|1.2658227848100001
+09 Score d'évaluation moyen (SIMULÉ)|Total|2.980679123040435
+09 Score d'évaluation moyen (SIMULÉ)|NXP|2.9894563426688632
+09 Score d'évaluation moyen (SIMULÉ)|Année 2024|2.6245085190039319
+09 Score d'évaluation moyen (SIMULÉ)|NXP, année 2024|2.4526315789473685
+10 Nb brevets stratégiques (SIMULÉ)|Total|5422.0
+10 Nb brevets stratégiques (SIMULÉ)|NXP|967.0
+10 Nb brevets stratégiques (SIMULÉ)|Année 2024|273.0
+10 Nb brevets stratégiques (SIMULÉ)|NXP, année 2024|27.0
+11 Taux de brevets évalués % (SIMULÉ)|Total|59.682375280510001
+11 Taux de brevets évalués % (SIMULÉ)|NXP|58.795040681906002
+11 Taux de brevets évalués % (SIMULÉ)|Année 2024|61.457913813933999
+11 Taux de brevets évalués % (SIMULÉ)|NXP, année 2024|60.126582278481003
+12 Nb brevets à abandonner très cités (SIMULÉ, >= 5 citations)|Total|33.0
+12 Nb brevets à abandonner très cités (SIMULÉ, >= 5 citations)|NXP|9.0
+12 Nb brevets à abandonner très cités (SIMULÉ, >= 5 citations)|Année 2024|0.0
+12 Nb brevets à abandonner très cités (SIMULÉ, >= 5 citations)|NXP, année 2024|0.0
+
+(44 rows affected)
