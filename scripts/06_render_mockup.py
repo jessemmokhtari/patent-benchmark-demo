@@ -16,7 +16,7 @@ ORDER = ["Texas Instruments", "Infineon", "STMicroelectronics", "NXP"]
 TITLE = "Démo – benchmark de brevets (données publiques USPTO)"
 FOOT = ("Données publiques USPTO – échantillon de démonstration. Brevets américains utility accordés 2015–2024. "
         "Chiffres valables dans cet échantillon uniquement.")
-TAG = "Maquette de rendu générée à partir des données SQL Server – ce n'est pas une capture Power BI"
+TAG = "Aperçu du tableau de bord – rendu à partir des données SQL Server"
 
 
 def read_tsv(p):
@@ -134,9 +134,9 @@ def page(n, body, banner=None):
     return (f'<section><svg viewBox="0 0 1280 720" width="1280" height="720" font-family="Segoe UI, Arial, sans-serif">'
             f'<rect width="1280" height="720" fill="#f6f7f9"/>{ban}'
             f'<text x="24" y="{top+34}" font-size="22" font-weight="700" fill="#1f2937">{esc(TITLE)}</text>'
-            f'<text x="1256" y="{top+30}" font-size="11" text-anchor="end" fill="#9ca3af">{esc(TAG)}</text>'
             f'{body}'
             f'<text x="24" y="708" font-size="10.5" fill="#6b7280">{esc(FOOT)}</text>'
+            f'<text x="1180" y="708" font-size="10.5" text-anchor="end" fill="#9ca3af">{esc(TAG)}</text>'
             f'<text x="1256" y="708" font-size="10.5" text-anchor="end" fill="#9ca3af">Page {n}/4</text></svg></section>')
 
 

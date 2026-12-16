@@ -122,7 +122,7 @@ Dans Power BI Desktop (`powerbi/demo.pbix`, fait à la main) :
   captures « avant / après », §6 et §7 de `docs/tableau_to_powerbi_migration.md`.
 
 **Maquette de rendu.** Les 4 pages sont aussi rendues hors Power BI ([docs/mockup/](docs/mockup/), `maquette_page1.png` à `maquette_page4.png`),
-à partir des mêmes données. Elles servent d'aperçu et de modèle visuel ; chaque image porte la mention « ce n'est pas une capture Power BI ».
+à partir des mêmes données. Elles servent d'aperçu et de modèle visuel ; chaque image porte, en bas de page, la mention « Aperçu du tableau de bord – rendu à partir des données SQL Server ».
 **Ne pas les présenter comme des captures d'écran Power BI.**
 
 ## Livrables à produire à la main
